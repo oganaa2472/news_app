@@ -113,11 +113,12 @@ com.example.newsapp
 └── utils              # Constants (API_KEY, BASE_URL) and helper functions
 
 
-git clone [https://github.com/oganaa2472/news-app.git](https://github.com/oganaa2472/news-app.git)
+git clone [https://github.com/oganaa2472/news_app](https://github.com/oganaa2472/news_app)
 
 ```
 
 ## 👤 Author
 
 - Gana Android Developer Focus: MVVM | Retrofit | Kotlin
+
 # news_app
